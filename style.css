@@ -1,0 +1,87 @@
+:root {
+  --navy: #172e50;
+  --blue: #7189aa;
+  --light-blue: #dce6f1;
+  --paper: #fff;
+  --background: #edf2f8;
+  --ink: #263c5b;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  background: radial-gradient(#cbd7e5 .8px, transparent .8px), var(--background);
+  background-size: 18px 18px;
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+.page { width: min(100% - 30px, 900px); margin: auto; }
+.top-note { display:flex; justify-content:space-between; padding:24px 5px; color:var(--navy); font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+.tiny-heart { font-size:22px; }
+.paper { background:var(--paper); border:1px solid #d5dfeb; box-shadow:7px 8px 0 rgba(23,46,80,.09); position:relative; }
+.hero { margin:25px auto 110px; padding:90px 25px; text-align:center; border-radius:5px; outline:1px dashed #9aadc5; outline-offset:-12px; }
+.tape { position:absolute; width:105px; height:27px; background:rgba(180,198,220,.65); border-left:1px dashed #8da2bd; border-right:1px dashed #8da2bd; }
+.tape-top { top:-12px; left:50%; transform:translateX(-50%) rotate(-3deg); }
+.tape-left { top:-12px; left:30px; transform:rotate(-8deg); }
+.tape-right { top:-12px; right:30px; transform:rotate(8deg); }
+.eyebrow,.mini-label { font-size:10px; letter-spacing:3px; color:#7186a2; font-weight:600; }
+.hero h1 { font-family:"Playfair Display",serif; color:var(--navy); font-size:clamp(48px,9vw,82px); margin:22px 0 12px; }
+.hero h1 span { color:#8aa3c2; }
+.hero-subtitle { color:#657b98; font-size:14px; }
+.doodle { font-size:27px; margin:30px 0; color:#8199b7; }
+.love-button { display:inline-block; text-decoration:none; color:white; background:var(--navy); padding:13px 25px; border-radius:30px; font-size:12px; letter-spacing:1px; transition:.3s; }
+.love-button:hover { background:#49688f; transform:translateY(-3px); }
+.handwritten { font-family:"Caveat",cursive; color:#5e7799; font-size:22px; }
+.hero .handwritten { margin-top:25px; }
+.section { margin-bottom:115px; }
+.section-heading { text-align:center; margin-bottom:38px; }
+.section-heading h2 { font-family:"Playfair Display",serif; font-size:clamp(36px,6vw,55px); color:var(--navy); line-height:1.2; margin-top:15px; }
+.section-heading h2 i { color:#8299b7; font-weight:500; }
+.section-desc { color:#74869e; font-size:13px; margin-top:13px; }
+.birthday-card { max-width:570px; margin:auto; padding:55px 35px; text-align:center; border-radius:4px; outline:1px dashed #a5b5c9; outline-offset:-10px; }
+.birthday-card p:not(.handwritten) { max-width:410px; margin:15px auto; line-height:1.9; font-size:14px; color:#65768d; }
+.big { font-size:34px; }
+.star { font-size:30px; color:#9aadc5; }
+.signature { font-family:"Caveat",cursive; font-size:25px; margin-top:25px; color:var(--navy); }
+.photo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:55px 35px; max-width:700px; margin:auto; justify-items:center; }
+.polaroid { width:min(100%,285px); padding:12px 12px 22px; background:white; box-shadow:4px 7px 17px rgba(23,46,80,.13); border:1px solid #dce4ed; position:relative; }
+.polaroid::before { content:""; position:absolute; width:65px; height:20px; background:rgba(180,198,220,.6); top:-9px; left:50%; transform:translateX(-50%) rotate(-4deg); z-index:2; }
+.rotate-left { transform:rotate(-3deg); }
+.rotate-right { transform:rotate(3deg); }
+.photo { width:100%; aspect-ratio:4/4.5; background:#e7edf4; overflow:hidden; }
+.photo img { width:100%; height:100%; object-fit:cover; display:block; }
+.polaroid figcaption { font-family:"Caveat",cursive; text-align:center; font-size:22px; margin-top:10px; color:var(--navy); }
+.center { text-align:center; margin-top:45px; font-size:27px; }
+.reason-list { max-width:650px; margin:auto; display:grid; gap:15px; }
+.reason { padding:20px; background:white; border:1px dashed #a6b8cf; color:#526b8b; font-family:"Caveat",cursive; font-size:25px; box-shadow:3px 4px 0 #dce5ef; }
+.song-card { max-width:520px; margin:auto; padding:40px 25px 25px; border-radius:5px; text-align:center; }
+.music-icon { font-size:48px; color:var(--navy); }
+.song-caption { font-size:27px; margin:5px 0 20px; }
+.song-card iframe { display:block; border:0; }
+.small-note { color:#8293a9; font-size:11px; margin-top:18px; }
+.letter { max-width:620px; margin:auto; padding:55px 45px; line-height:2; border-radius:3px; outline:1px dashed #a5b5c9; outline-offset:-11px; }
+.letter p:not(.handwritten) { font-size:14px; color:#5e718b; margin:15px 0; }
+.letter-hi { font-size:32px; margin-bottom:15px; }
+.letter-end { text-align:right; font-size:27px; margin-top:25px; }
+.final-section { margin:30px 0 100px; }
+.final-card { background:var(--navy); color:white; text-align:center; padding:80px 25px; border:1px solid #9eb1c9; outline:1px dashed white; outline-offset:-12px; }
+.final-card .mini-label { color:#c3d2e4; }
+.final-stars { margin:25px 0; color:#c6d6e9; font-size:25px; }
+.final-card h2 { font-family:"Playfair Display",serif; font-size:clamp(48px,9vw,78px); line-height:1.15; }
+.final-card h2 i { color:#c4d4e8; font-weight:500; }
+.final-message { max-width:360px; margin:25px auto; color:#d0dceb; font-size:14px; line-height:1.8; }
+.forever-note { display:inline-block; border:1px dashed #c3d2e4; padding:13px 22px; margin-top:20px; font-family:"Caveat",cursive; font-size:25px; color:white; }
+.final-heart { font-size:35px; margin-top:25px; color:#d2deed; }
+footer { text-align:center; padding:20px 10px 45px; color:#71849d; font-size:11px; letter-spacing:1px; }
+footer .handwritten { font-size:23px; margin-top:10px; }
+.reveal { opacity:0; transform:translateY(25px); transition:opacity .8s ease,transform .8s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+@media(max-width:550px) {
+  .hero { padding:75px 20px; margin-bottom:85px; }
+  .photo-grid { gap:35px 12px; }
+  .polaroid { padding:8px 8px 17px; }
+  .polaroid figcaption { font-size:18px; }
+  .letter { padding:45px 28px; }
+  .reason { font-size:22px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  * { scroll-behavior:auto !important; transition:none !important; }
+}
